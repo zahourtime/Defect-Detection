@@ -1,0 +1,30 @@
+[
+  {
+    "file": "clean_01.png",
+    "method": "combined",
+    "count": 1,
+    "area_percent": 0.05,
+    "total_area_px": 100.5
+  },
+  {
+    "file": "clean_02.png",
+    "method": "combined",
+    "count": 0,
+    "area_percent": 0.0,
+    "total_area_px": 0.0
+  },
+  {
+    "file": "defect_crack.png",
+    "method": "combined",
+    "count": 6,
+    "area_percent": 0.879,
+    "total_area_px": 1757.5
+  },
+  {
+    "file": "defect_scratch.png",
+    "method": "combined",
+    "count": 3,
+    "area_percent": 0.167,
+    "total_area_px": 333.0
+  }
+]
